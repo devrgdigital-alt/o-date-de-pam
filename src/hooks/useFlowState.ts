@@ -3,9 +3,9 @@ import { useState, useEffect, useCallback } from 'react';
 type Updater<T> = T | ((prev: T) => T);
 
 const DEFAULT_MEDIA: Record<string, { mediaId: string; mimeType: string; name: string }> = {
-  'title_bg_media.v1': { mediaId: '/capa.jpg', mimeType: 'image/jpeg', name: 'capa.jpg' },
-  'intro_bg_media.v1': { mediaId: '/intro.jpg', mimeType: 'image/jpeg', name: 'intro.jpg' },
-  'letter_bg_media.v1': { mediaId: '/carta.jpg', mimeType: 'image/jpeg', name: 'carta.jpg' },
+  'title_bg_media.v1': { mediaId: '/capa.jpg.jpeg', mimeType: 'image/jpeg', name: 'capa.jpg.jpeg' },
+  'intro_bg_media.v1': { mediaId: '/intro.jpg.webp', mimeType: 'image/webp', name: 'intro.jpg.webp' },
+  'letter_bg_media.v1': { mediaId: '/carta.jpg.jpeg', mimeType: 'image/jpeg', name: 'carta.jpg.jpeg' },
 };
 
 export function useFlowState<T>(
